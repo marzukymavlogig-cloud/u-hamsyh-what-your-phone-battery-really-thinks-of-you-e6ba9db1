@@ -10,8 +10,10 @@ One line, 25 words or fewer, in the voice of a phone battery at 3%:
 
 > You snoozed five alarms, left the charger in yesterday's jeans, and at 3% I'm somehow the unreliable one.
 
-`main.ts` (Node 22) writes the line to `entry.txt` in `MAKEFUN_OUTPUT_DIR`
-(default `/output`), per the program/v1 harness gate (UTF-8, 1–200 characters).
+`main.ts` (Node 22) validates the entry (one line, 25 words or fewer,
+1–200 characters) and writes the unchanged line to `entry.txt` in
+`MAKEFUN_OUTPUT_DIR` (default `/output`), per the program/v1 harness gate
+(UTF-8, 1–200 characters).
 
 Run locally:
 
